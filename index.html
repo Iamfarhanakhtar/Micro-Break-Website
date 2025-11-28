@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro-Break Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Micro-Break Reminder</h1>
+        <p>Take healthy breaks every 30-45 minutes to stay refreshed!</p>
+        
+        <div id="timer-section">
+            <div id="timer">45:00</div>
+            <button id="start-btn">Start Timer</button>
+            <button id="stop-btn" style="display: none;">Stop Timer</button>
+        </div>
+        
+        <div id="break-section" style="display: none;">
+            <h2>Time for a Break!</h2>
+            <div id="break-content">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+            <button id="dismiss-btn">Done! Reset Timer</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

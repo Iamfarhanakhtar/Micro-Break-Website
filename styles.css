@@ -1,0 +1,121 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #e8f5e8, #c8e6c9); /* Light green gradient for health focus */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Timer Section */
+#timer {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #4caf50; /* Green for health */
+    margin: 20px 0;
+}
+
+button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 5px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Break Section */
+#break-section h2 {
+    color: #4caf50;
+}
+
+#break-content {
+    margin: 20px 0;
+}
+
+/* Animations */
+.eye-exercise {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.eye {
+    width: 50px;
+    height: 50px;
+    background: #333;
+    border-radius: 50%;
+    margin: 0 10px;
+    animation: blink 2s infinite;
+}
+
+@keyframes blink {
+    0%, 90% { transform: scaleY(1); }
+    95% { transform: scaleY(0.1); }
+}
+
+.stretch-exercise {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.arm {
+    width: 20px;
+    height: 80px;
+    background: #ff9800;
+    border-radius: 10px;
+    transform-origin: top;
+    animation: stretch 3s ease-in-out infinite;
+}
+
+@keyframes stretch {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(45deg); }
+}
+
+.breathing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    background: #2196f3;
+    border-radius: 50%;
+    animation: breathe 4s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.prompt {
+    font-size: 1.5rem;
+    color: #4caf50;
+}
